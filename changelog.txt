@@ -1,0 +1,4 @@
+1.0.0
+
+- Initial release.
+- Added compatibility between Nav's Motors refinery and any fluid registered under the forge:oil tag.

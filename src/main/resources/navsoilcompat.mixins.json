@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.gabriel.navsoilcompat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "navsoilcompat.refmap.json",
+  "mixins": [
+    "RefineryBlockEntityMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

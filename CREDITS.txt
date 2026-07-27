@@ -1,0 +1,5 @@
+Developed by bieel.g
+
+Special thanks to the developers of:
+- Minecraft Forge
+- SpongePowered Mixin
